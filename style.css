@@ -1,0 +1,38 @@
+        body{
+            background-color: azure;
+        }
+        header{
+            background-color: rgb(26, 26, 132);
+            height: 3em;
+            font-weight: bolder;
+            height: 4em;
+            /* display: flex; */
+            /* flex-direction: row; */
+        }
+        main{
+            background-color: rgb(26, 25, 25);
+            color: white;
+        }
+        img{
+            border-radius: 50%;
+            height: 15em;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+            margin: 55px;
+            color: whitesmoke;
+            height: 20px;
+            width: 30px;
+        }
+        a hover{
+            color: white;
+            font-size: larger;
+        }
+        input{
+            height: 3em;
+            width: 25em;
+        }
+        span{
+            color: black;
+        }
